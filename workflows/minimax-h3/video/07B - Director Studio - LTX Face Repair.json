@@ -1,0 +1,221 @@
+{
+  "id": "6a2daa65-c96b-4fa7-baaf-e6e8dbe5097d",
+  "revision": 0,
+  "last_node_id": 12,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 8,
+      "type": "H3ReviewFaceTrack",
+      "pos": [
+        0,
+        18
+      ],
+      "size": [
+        1130,
+        854
+      ],
+      "order": 0,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [],
+      "title": "Track one person   /   Stop after Approve track",
+      "properties": {
+        "Node name for S&R": "H3ReviewFaceTrack"
+      },
+      "color": "#224E48",
+      "bgcolor": "#173735",
+      "widgets_values": [
+        "{}"
+      ],
+      "widgets_values_named": {
+        "selection": "{}"
+      }
+    },
+    {
+      "id": 10,
+      "type": "LoadImage",
+      "pos": [
+        1220,
+        18
+      ],
+      "size": [
+        370,
+        445
+      ],
+      "order": 1,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "title": "Portrait   /   Same person, clear face",
+      "properties": {
+        "Node name for S&R": "LoadImage",
+        "cnr_id": "comfy-core"
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "example.png",
+        "upload": "image"
+      },
+      "color": "#344B65",
+      "bgcolor": "#203348"
+    },
+    {
+      "id": 11,
+      "type": "H3LTXFaceRepair",
+      "pos": [
+        1680,
+        18
+      ],
+      "size": [
+        1000,
+        854
+      ],
+      "order": 2,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "portrait",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [],
+      "title": "07B   /   Portrait guides, LTX repair and comparison",
+      "properties": {
+        "Node name for S&R": "H3LTXFaceRepair"
+      },
+      "widgets_values": [
+        "{}"
+      ],
+      "widgets_values_named": {
+        "selection": "{}"
+      },
+      "color": "#224E48",
+      "bgcolor": "#173735"
+    },
+    {
+      "id": 12,
+      "type": "MarkdownNote",
+      "pos": [
+        1220,
+        527
+      ],
+      "size": [
+        370,
+        345
+      ],
+      "order": 3,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [],
+      "title": "First comparison",
+      "properties": {},
+      "widgets_values": [
+        "### One shot at a time\n1. On the left, choose the original take, track a face and protect any uncertain frames. **Approve track**.\n2. Load a portrait of that person above. On the right, select **Check** and **Preview one guide**. Inspect the eyes and mouth.\n3. **Repair with LTX** saves an editable copy. Compare it with the original and try a new blend without sampling again.\n\nUse the panel buttons. **Repair face** on the left runs native 07. Continue movies from the paired original."
+      ],
+      "color": "#344B65",
+      "bgcolor": "#203348"
+    }
+  ],
+  "links": [
+    [
+      1,
+      10,
+      0,
+      11,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "07B    /    Director Studio    ·    Track and approve",
+      "bounding": [
+        -24,
+        -80,
+        1178,
+        978
+      ],
+      "color": "#3A756C",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Identity reference",
+      "bounding": [
+        1196,
+        -80,
+        418,
+        978
+      ],
+      "color": "#577598",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "Experimental    /    P-H3 Image + LTX 2.5",
+      "bounding": [
+        1656,
+        -80,
+        1048,
+        978
+      ],
+      "color": "#3A756C",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.55,
+      "offset": [
+        102,
+        185
+      ]
+    },
+    "frontendVersion": "1.59.1"
+  },
+  "version": 0.4
+}
