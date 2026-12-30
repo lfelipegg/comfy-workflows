@@ -1,13 +1,13 @@
 # ComfyUI workflows · Krea 2 & MiniMax H3
 
-**8 photo workflows · 19 video workflows**
+**14 photo workflows · 19 video workflows**
 
 [Installation](docs/installation.md) · [Models](docs/models.md) · [Custom nodes](docs/custom-nodes.md) · [Troubleshooting](docs/troubleshooting.md)
 
 Make a still, change one detail, or use it to direct a shot with sound. The video collection follows a take from its first frame through continuations, alternate endings and local repairs. Each guide includes a prompt to try, the saved settings and a link to the editable ComfyUI graph.
 
 > [!IMPORTANT]
-> **Check dependencies before downloading weights.** The eight photo graphs and fourteen video graphs through 05 use public node packs. **05C, 05D, 06, 07 and 07B** need [local extensions](docs/custom-nodes.md#local-extensions) that are unavailable here. The [model guide](docs/models.md) flags local filenames and unverified weights, including the SeedVR2 repack used by Krea 01.
+> **Check dependencies before downloading weights.** All 14 photo graphs and the 14 video graphs through 05 use public node packs. **H3 Video 05C, 05D, 06, 07 and 07B** need [local extensions](docs/custom-nodes.md#local-extensions) that are unavailable here. The [model guide](docs/models.md) flags local filenames and unverified weights, including the SeedVR2 repack used by Krea 01.
 
 ## Quick start
 
@@ -40,7 +40,10 @@ Make a still, change one detail, or use it to direct a shot with sound. The vide
 
 ### Original or Director Studio?
 
-Choose an **original** when you already know the shot. The six original starters have a manual prompt and an optional writer. Original 05 takes your continuation prompt directly. **[Director Studio](workflows/minimax-h3/video/shots.md#director-studio)** adds writing levels, reference roles where relevant, concept choices and a browser review before sampling. You can still choose **0 Manual**. The face tools use separate tracking and approval panels.
+Choose an **original** when you already know the shot. Choose **Director Studio** to explore three concepts or review and edit the prompt in your browser before sampling. **0 Manual** keeps the review step and skips the writer.
+
+- **[Krea 2 Photo](workflows/krea-2/photo/README.md#director-studio)** pairs each of the six originals with a Studio edition. Both use the same image settings. Studio adds controls for framing, light, focus and exact lettering.
+- **[MiniMax H3 Video](workflows/minimax-h3/video/shots.md#director-studio)** offers Studio versions of the six starters and [continuation 05](workflows/minimax-h3/video/finishing.md#05-studio). Original 05 takes your continuation prompt directly. The face tools use separate tracking and approval panels.
 
 ## Hardware and limits
 

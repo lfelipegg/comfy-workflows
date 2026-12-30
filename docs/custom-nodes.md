@@ -6,15 +6,15 @@ Choose **one row** to start. This inventory includes nodes inside subgraphs, inc
 
 | Workflow | Public packs for the saved graph | Local dependency |
 | --- | --- | --- |
-| Krea 01, 02, 06 | LFGG, RES4LYF, Custom Scripts | None |
-| Krea 03–05 | Same three plus Krea2Edit | None |
+| Krea originals 01–06 | LFGG, RES4LYF, Custom Scripts. Add Krea2Edit for 03–05. | None |
+| Krea Studio 01–06 | LFGG, RES4LYF, Impact Pack, Pixaroma. Add Krea2Edit for 03–05. | None |
 | Both H3 photos | LFGG | None |
 | Original video 01, 02, 02B, 03, 03B, 04 | LFGG, KJNodes, CRT | None |
-| Studio 01, 02B, 02C, 03, 03B, 04 | LFGG, KJNodes, CRT, Impact Pack, Pixaroma | None |
-| Original 05 | LFGG, KJNodes, CRT, MiniMax H3 Extender | None |
-| Studio 05 | Original 05 packs plus Comfyroll, Impact Pack, Pixaroma | None |
+| Video Studio 01, 02B, 02C, 03, 03B, 04 | LFGG, KJNodes, CRT, Impact Pack, Pixaroma | None |
+| Original video 05 | LFGG, KJNodes, CRT, MiniMax H3 Extender | None |
+| Video Studio 05 | Original 05 packs plus Comfyroll, Impact Pack, Pixaroma | None |
 | 05C and 05D | Studio 05 packs, including CRT for state storage | [Movie modules](#local-extensions) |
-| 06 | LFGG, KJNodes, Impact Pack, Pixaroma, NVIDIA VFX, CRT for state storage | [Refinement and movie modules](#local-extensions) |
+| Video 06 | LFGG, KJNodes, Impact Pack, Pixaroma, NVIDIA VFX, CRT for state storage | [Refinement and movie modules](#local-extensions) |
 | 07 and 07B | H3 FaceRefine, Impact Subpack with its Impact Pack setup, CRT for paired states | [Tracking, repair and source modules](#local-extensions) |
 
 ## Public repositories
@@ -25,7 +25,8 @@ Choose **one row** to start. This inventory includes nodes inside subgraphs, inc
 
 | Node ID | Role |
 | --- | --- |
-| `LFGG_CompositionImageByAspectRatio` | Krea working dimensions. These graphs use its size outputs. |
+| `LFGG_CompositionImageByAspectRatio` | Krea originals use its size outputs for the working canvas. |
+| `LFGG_DimensionsByAspectRatio` | Krea Studio working dimensions from the ratio and long edge. |
 | `LFGG_DimensionsByRatioAndMegapixels`, `LFGG_ImageDimensionsByMegapixels` | H3 canvas from a chosen ratio or a picture. |
 | `LFGG_PowerLoraLoaderFolder` | Ordered adapters. The picker selects a candidate. Enabled rows apply it. |
 | `LFGG_PromptComposer` | Text, styles and wildcards in the photos and six original video starters. |
@@ -37,7 +38,7 @@ Choose **one row** to start. This inventory includes nodes inside subgraphs, inc
 | Maintainer and repository | Graph IDs and purpose |
 | --- | --- |
 | [ClownsharkBatwing · RES4LYF](https://github.com/ClownsharkBatwing/RES4LYF) | `ClownsharKSampler_Beta` runs after the primary Krea sampler, including when restoration is off. |
-| [pythongosssss · Custom Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) | `ShowText\|pysssss` displays the selected Krea prompt. |
+| [pythongosssss · Custom Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) | `ShowText\|pysssss` displays the selected prompt in Krea originals. |
 | [lbouaraba · Krea2Edit](https://github.com/lbouaraba/comfyui-krea2edit) | `Krea2EditGroundedEncode`, `Krea2EditModelPatch` for the image-aware editors. Use a build with the fit mode and reference boost controls. |
 | [kijai · KJNodes](https://github.com/kijai/ComfyUI-KJNodes) | `MiniMaxH3TokenCounter` throughout 01–06, `ImageResizeKJv2` in 01, `PreviewAnimation` for continuation and `GetImagesFromBatchIndexed` for Studio continuation cues. |
 | [PGCRT · CRT-Nodes](https://github.com/PGCRT/CRT-Nodes) | `SaveLatentsConditioning` and `LoadLatentsConditioning`. The installed 2.21.0 pack uses the v2 codec with nested video and audio tensors. Movie and refinement helpers also import this codec directly. |
@@ -66,7 +67,7 @@ An import of another module's Python helpers doesn't load its entire canvas. For
 <details>
 <summary>Full native inventory and audit scope</summary>
 
-Across 27 files there are 77 subgraph definitions and 98 distinct node types after resolving subgraph instances. The breakdown is 63 native backend types, the frontend's `MarkdownNote`, seven LFGG types, 16 other public custom types and 11 local types. Helpers called from Python aren't counted as graph nodes. All saved nodes use normal mode. Inactive paths here are controlled by switches, review gates, lazy inputs and empty adapter lists.
+Across 33 files there are 107 subgraph definitions and 99 distinct node types after resolving subgraph instances. The breakdown is 63 native backend types, the frontend's `MarkdownNote`, eight LFGG types, 16 other public custom types and 11 local types. Helpers called from Python aren't counted as graph nodes. All saved nodes use normal mode. Inactive paths here are controlled by switches, review gates, lazy inputs and empty adapter lists.
 
 | Native group | Node IDs |
 | --- | --- |

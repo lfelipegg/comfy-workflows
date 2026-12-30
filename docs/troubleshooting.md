@@ -20,7 +20,7 @@ Read the exact node ID in the warning and check the [pack table](custom-nodes.md
 | Symptom | What to check |
 | --- | --- |
 | Plain text fails with a missing library error | [Configure Prompt Composer](installation.md#configure-lfgg). Check the CSV header, absolute paths and wildcard directory. |
-| Prompt Assistant cannot find a model or skill | Refresh the server list. Check each nested writer's selection and vision support. For Krea 01 and 02, configure the requested skill or clear that field. To skip writing, use [manual mode](installation.md#optional-writing-assistant). |
+| Prompt Assistant cannot find a model or skill | Refresh the server list. In Krea Studio, replace the saved local model in the concept and main writers. Check vision support for photo inputs. In Krea originals 01 and 02, configure the requested skill or clear that field. To skip writing, use [manual mode](installation.md#optional-writing-assistant). |
 | The Studio draft has old details | Set Final to **Pause**. **Keep** can bypass the new draft. Reset Ideas to **Pass** unless requesting concepts. Replace saved role details and constraints as well as pictures. |
 | Nothing happens after the draft | Look for an active **Ideas** or **Final** review. Edit there and press **Continue** once. Check the Pixaroma browser extension if controls are missing. A direct API run cannot reproduce these browser stops. |
 | Rerolling changes too many things | Keep the final wording and source fixed. Vary the generation seed alone. In Krea fix both sampler seeds. In 05 the CRT seed chooses a file. Change **B seed** to vary the action. |
