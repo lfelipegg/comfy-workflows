@@ -8,7 +8,7 @@ The links point to publisher file listings or file pages. Check access and terms
 
 ## Krea 2 photo
 
-Both editions of each Krea workflow use the same image models. Choose one diffusion model, add the common encoder and VAE, then add the edit LoRA for **03–05** only.
+All three editions of each Krea workflow use the same image models. Choose one diffusion model, add the common encoder and VAE, then add the edit LoRA for **03–05** only.
 
 | Use | Saved path | Source |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ Both editions of each Krea workflow use the same image models. Choose one diffus
 | All · image VAE | `vae/qwen_image_vae.safetensors` | [Comfy-Org · VAE](https://huggingface.co/Comfy-Org/Krea-2/tree/main/vae) |
 | 03–05 · model-only LoRA | `loras/Krea 2/Krea 2 Identity Edit/krea2_identity_edit_v1_2.safetensors` | [conradlocke · Identity Edit v1.2](https://huggingface.co/conradlocke/krea2-identity-edit/blob/main/krea2_identity_edit_v1_2.safetensors) at strength 1.0 |
 
-Both editions of 01 open with [SeedVR2](#seedvr2) enabled. All twelve files start with an empty LFGG LoRA list. The picker can display a filename without applying it. The dedicated Identity Edit loader is independent.
+All three editions of 01 open with [SeedVR2](#seedvr2) enabled. All 18 Krea files start with an empty LFGG LoRA list. The picker can display a filename without applying it. The dedicated Identity Edit loader is independent.
 
 ## P-H3 photo
 

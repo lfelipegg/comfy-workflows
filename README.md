@@ -1,20 +1,20 @@
 # ComfyUI workflows · Krea 2 & MiniMax H3
 
-**14 photo workflows · 19 video workflows**
+**20 photo workflows · 19 video workflows**
 
 [Installation](docs/installation.md) · [Models](docs/models.md) · [Custom nodes](docs/custom-nodes.md) · [Troubleshooting](docs/troubleshooting.md)
 
 Make a still, change one detail, or use it to direct a shot with sound. The video collection follows a take from its first frame through continuations, alternate endings and local repairs. Each guide includes a prompt to try, the saved settings and a link to the editable ComfyUI graph.
 
 > [!IMPORTANT]
-> **Check dependencies before downloading weights.** All 14 photo graphs and the 14 video graphs through 05 use public node packs. **H3 Video 05C, 05D, 06, 07 and 07B** need [local extensions](docs/custom-nodes.md#local-extensions) that are unavailable here. The [model guide](docs/models.md) flags local filenames and unverified weights, including the SeedVR2 repack used by Krea 01.
+> **Check dependencies before downloading weights.** The six [Interactive Krea editions](workflows/krea-2/photo/README.md#interactive-director-studio) need a build of [LFGG Nodes](docs/custom-nodes.md#lfgg) with `LFGG_DirectorStudio`. The other 14 photo graphs and the 14 video graphs through 05 use public node packs. **H3 Video 05C, 05D, 06, 07 and 07B** need [local extensions](docs/custom-nodes.md#local-extensions) that are unavailable here. The [model guide](docs/models.md) flags local filenames and unverified weights, including the SeedVR2 repack used by Krea 01.
 
 ## Quick start
 
 1. Pick a first run. [H3 Photo 01](workflows/minimax-h3/photo/README.md#01) makes a still from text with one custom pack. [H3 Video 04](workflows/minimax-h3/video/shots.md#04) makes a short clip with sound from text alone. Both open with the writing assistant off.
-2. [Set up ComfyUI and LFGG](docs/installation.md). Check the [node list](docs/custom-nodes.md) for that file and install its [model set](docs/models.md). Even plain text in Prompt Composer needs a small local configuration.
+2. [Set up ComfyUI and LFGG](docs/installation.md). Check the [node list](docs/custom-nodes.md) for that file and install its [model set](docs/models.md). Graphs with Prompt Composer need a small local configuration even for plain text.
 3. Open the guide's JSON link, download the raw file from GitHub and drop it on the ComfyUI canvas. Select your installed weights and replace any sample image names. Save a working copy.
-4. Enter the example prompt and press **Run**. In a Studio graph, check the draft and press **Continue** in **Final** to render. For video, check both the MP4 and [saved take](workflows/minimax-h3/video/shots.md#save-a-take) before changing the seed.
+4. Enter the example prompt. In Interactive Director Studio, choose **Open Studio**, review the prompt and click **Apply** before **Run**. In graphs with a **Final** pause, press **Run**, review the draft and click **Continue** to render. For video, check both the MP4 and [saved take](workflows/minimax-h3/video/shots.md#save-a-take) before changing the seed.
 
 ## Which workflow should I use?
 
@@ -38,12 +38,15 @@ Make a still, change one detail, or use it to direct a shot with sound. The vide
 
 **[MiniMax H3 · Video](workflows/minimax-h3/video/README.md)** includes [12 ways to start a shot](workflows/minimax-h3/video/shots.md) and [7 ways to work with existing footage](workflows/minimax-h3/video/finishing.md). The video catalog links every JSON and maps which outputs can feed another graph.
 
-### Original or Director Studio?
+### Which edition should I use?
 
-Choose an **original** when you already know the shot. Choose **Director Studio** to explore three concepts or review and edit the prompt in your browser before sampling. **0 Manual** keeps the review step and skips the writer.
+Each Krea 2 photo task has three editions with the same saved image settings.
 
-- **[Krea 2 Photo](workflows/krea-2/photo/README.md#director-studio)** pairs each of the six originals with a Studio edition. Both use the same image settings. Studio adds controls for framing, light, focus and exact lettering.
-- **[MiniMax H3 Video](workflows/minimax-h3/video/shots.md#director-studio)** offers Studio versions of the six starters and [continuation 05](workflows/minimax-h3/video/finishing.md#05-studio). Original 05 takes your continuation prompt directly. The face tools use separate tracking and approval panels.
+- **Original** takes your prompt directly with **Use LLM** off.
+- **[Director Studio](workflows/krea-2/photo/README.md#director-studio)** pauses a run for browser review. Choose **0 Manual** to keep the review step and skip the writer.
+- **[Interactive Director Studio](workflows/krea-2/photo/README.md#interactive-director-studio)** lets you develop and save a draft before queuing, compare options in Gallery and apply the approved wording to the graph.
+
+**[MiniMax H3 Video](workflows/minimax-h3/video/shots.md#director-studio)** offers Studio versions of the six starters and [continuation 05](workflows/minimax-h3/video/finishing.md#05-studio). Original 05 takes your continuation prompt directly. The face tools use separate tracking and approval panels.
 
 ## Hardware and limits
 

@@ -6,6 +6,8 @@
 
 Read the exact node ID in the warning and check the [pack table](custom-nodes.md). Open the affected subgraph too. For missing **PH3ImageConditioning**, **CustomCombo**, **SeedNode**, **LatentUpscaleModelLoader** or **SeedVR2TemporalChunk**, check your ComfyUI core version. If a custom node is installed but missing, check the first import error at startup and whether the browser loaded the pack's scripts.
 
+If **LFGG_DirectorStudio** is missing, install the [LFGG build with the Interactive editor](custom-nodes.md#lfgg). If the node loads but **Open Studio** is missing, check that the backend and browser extension come from the same build and reload the page.
+
 **LoadH3MovieCut**, **LoadH3StudioCut**, **LoadH3RefineTake**, **H3ReviewFaceTrack** and **H3LTXFaceRepair** identify [local dependencies](custom-nodes.md#local-extensions). The single panel in 07 is intentional. No public pack in this collection replaces those controls.
 
 ## Missing weights
@@ -21,6 +23,8 @@ Read the exact node ID in the warning and check the [pack table](custom-nodes.md
 | --- | --- |
 | Plain text fails with a missing library error | [Configure Prompt Composer](installation.md#configure-lfgg). Check the CSV header, absolute paths and wildcard directory. |
 | Prompt Assistant cannot find a model or skill | Refresh the server list. In Krea Studio, replace the saved local model in the concept and main writers. Check vision support for photo inputs. In Krea originals 01 and 02, configure the requested skill or clear that field. To skip writing, use [manual mode](installation.md#optional-writing-assistant). |
+| Interactive asks for an approved prompt | On 03–06 choose **Review source** first. Review the final wording and click **Apply** before **Run**. Saving a draft alone leaves the applied prompt unchanged. |
+| Interactive cannot open a picture as a new edit | Check the profile, folder and exact [template filenames](installation.md#interactive-templates). For a retained source from a different installation, import the Studio project or choose the original picture at 11 and review it again. |
 | The Studio draft has old details | Set Final to **Pause**. **Keep** can bypass the new draft. Reset Ideas to **Pass** unless requesting concepts. Replace saved role details and constraints as well as pictures. |
 | Nothing happens after the draft | Look for an active **Ideas** or **Final** review. Edit there and press **Continue** once. Check the Pixaroma browser extension if controls are missing. A direct API run cannot reproduce these browser stops. |
 | Rerolling changes too many things | Keep the final wording and source fixed. Vary the generation seed alone. In Krea fix both sampler seeds. In 05 the CRT seed chooses a file. Change **B seed** to vary the action. |
@@ -42,7 +46,7 @@ If a movie repeats a gesture or a syllable at the join, inspect the last second 
 
 ## Memory runs out
 
-Start with one job. Lower the canvas budget or requested seconds, check active reference sizes and keep **match** sizing. In photos, try the base path before a 4096 px finish. In Studio, try **0 Manual** and check whether a separate writer is still resident. On a fixed movie canvas, choose a shorter extension that exceeds the overlap.
+Start with one job. Lower the canvas budget or requested seconds, check active reference sizes and keep **match** sizing. In photos, try the base path before a 4096 px finish. Try **Manual** in Interactive or **0 Manual** in a Studio graph with pause controls. Check whether a separate writer is still resident. On a fixed movie canvas, choose a shorter extension that exceeds the overlap.
 
 For 06 SeedVR2, try 17 or 13 frames per chunk with three latent frames of overlap. Whole decoded batches still use host RAM. For 07B, shorten the approved interval before previewing all guides. Keep room on disk for a full movie copy per cut and for editable patches.
 

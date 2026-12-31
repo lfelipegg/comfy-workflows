@@ -8,6 +8,7 @@ Choose **one row** to start. This inventory includes nodes inside subgraphs, inc
 | --- | --- | --- |
 | Krea originals 01–06 | LFGG, RES4LYF, Custom Scripts. Add Krea2Edit for 03–05. | None |
 | Krea Studio 01–06 | LFGG, RES4LYF, Impact Pack, Pixaroma. Add Krea2Edit for 03–05. | None |
+| Krea Interactive 01–06 | [LFGG with Director Studio](#lfgg), RES4LYF. Add Krea2Edit for 03–05. | None |
 | Both H3 photos | LFGG | None |
 | Original video 01, 02, 02B, 03, 03B, 04 | LFGG, KJNodes, CRT | None |
 | Video Studio 01, 02B, 02C, 03, 03B, 04 | LFGG, KJNodes, CRT, Impact Pack, Pixaroma | None |
@@ -23,13 +24,16 @@ Choose **one row** to start. This inventory includes nodes inside subgraphs, inc
 
 [comfyui-lfgg-nodes](https://github.com/lfelipegg/comfyui-lfgg-nodes) is the author's public pack. Use the frontend extension bundled with it. The [configuration guide](installation.md#configure-lfgg) covers both manual and assisted writing.
 
+For **Krea Interactive 01–06**, use a build with `LFGG_DirectorStudio` and the matching browser extension. The reference build is [LFGG Nodes commit `00f404f`](https://github.com/lfelipegg/comfyui-lfgg-nodes/commit/00f404fb45a31d36d4efd5c808de5252be4941ff). Confirm that **Open Studio** appears at node **502**. The Interactive graphs use LFGG's own editor and need neither Impact Pack nor Pixaroma.
+
 | Node ID | Role |
 | --- | --- |
 | `LFGG_CompositionImageByAspectRatio` | Krea originals use its size outputs for the working canvas. |
-| `LFGG_DimensionsByAspectRatio` | Krea Studio working dimensions from the ratio and long edge. |
+| `LFGG_DirectorStudio` | Krea Interactive editor, source review, Gallery and approved prompt output. |
+| `LFGG_DimensionsByAspectRatio` | Both Krea Studio editions get working dimensions from the ratio and long edge. |
 | `LFGG_DimensionsByRatioAndMegapixels`, `LFGG_ImageDimensionsByMegapixels` | H3 canvas from a chosen ratio or a picture. |
 | `LFGG_PowerLoraLoaderFolder` | Ordered adapters. The picker selects a candidate. Enabled rows apply it. |
-| `LFGG_PromptComposer` | Text, styles and wildcards in the photos and six original video starters. |
+| `LFGG_PromptComposer` | Text, styles and wildcards in Krea originals, Krea Studio, both H3 photos and six original video starters. |
 | `LFGG_PromptAssistant` | Calls a separately configured writing server. |
 | `LFGG_StringJoin` | Assembles Krea writing instructions and contributions in socket order. |
 
@@ -67,7 +71,7 @@ An import of another module's Python helpers doesn't load its entire canvas. For
 <details>
 <summary>Full native inventory and audit scope</summary>
 
-Across 33 files there are 107 subgraph definitions and 99 distinct node types after resolving subgraph instances. The breakdown is 63 native backend types, the frontend's `MarkdownNote`, eight LFGG types, 16 other public custom types and 11 local types. Helpers called from Python aren't counted as graph nodes. All saved nodes use normal mode. Inactive paths here are controlled by switches, review gates, lazy inputs and empty adapter lists.
+Across 39 files there are 113 subgraph definitions and 100 distinct node types after resolving subgraph instances. The breakdown is 63 native backend types, the frontend's `MarkdownNote`, nine LFGG types, 16 other public custom types and 11 local types. Helpers called from Python aren't counted as graph nodes. All saved nodes use normal mode. Inactive paths here are controlled by switches, review gates, lazy inputs and empty adapter lists.
 
 | Native group | Node IDs |
 | --- | --- |
